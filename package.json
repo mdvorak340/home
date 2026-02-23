@@ -1,0 +1,16 @@
+{
+  "name": "homepage",
+  "description": "Browser homepage",
+  "scripts": {
+      "build": "npx webpack"
+  },
+  "author": "Mozzie Dvorak",
+  "license": "MIT",
+  "dependencies": {
+    "ellipsi": "^2.7.0"
+  },
+  "devDependencies": {
+    "webpack": "^5.99.9",
+    "webpack-cli": "^6.0.1"
+  }
+}
