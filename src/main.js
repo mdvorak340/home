@@ -27,7 +27,7 @@ const Page = [
         Notepad(),
     ),
     footer(
-        p(AllCaps('mdvorak 2026'))
+        p(AllCaps('mdvorak 17.12.2026 16.22'))
     ),
 ]
 
