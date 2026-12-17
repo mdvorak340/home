@@ -49,17 +49,17 @@ export default function DrawingCanvas(width, height) {
 
     const DrawingCanvas = canvas(
         { width: width, height: height },
-        on('mousedown', (event) => {
+        on('pointerdown', (event) => {
             isDrawing = true
             context.beginPath()
             act('M', relativePosition(event, DrawingCanvas))
         }),
-        on('mousemove', (event) => {
+        on('pointermove', (event) => {
             if (isDrawing) {
                 act('L', relativePosition(event, DrawingCanvas))
             }
         }),
-        on('mouseenter', (event) => {
+        on('pointerenter', (event) => {
             if (isDrawing) {
                 act('M', relativePosition(event, DrawingCanvas))
             }
@@ -85,7 +85,7 @@ export default function DrawingCanvas(width, height) {
         }
     }).observe(DrawingCanvasContainer)
 
-    document.addEventListener('mouseup', () => {
+    document.addEventListener('pointerup', () => {
         if (isDrawing) {
             isDrawing = false
             storeCanvas()
