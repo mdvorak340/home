@@ -7,8 +7,8 @@ const AllCaps = (...x) => span({ class: 'ac' }, ...x)
 
 const Page = [
     header(
-        p('Welcome back'),
-        h1('Today is ', DateTime(60_000)),
+        p('Tervetuloa,'),
+        h1('Täänän on ', DateTime(60_000)),
     ),
     section({ id:'dates' },
         dl(
@@ -19,14 +19,6 @@ const Page = [
             dt('ISO'),
             dd(ISOTime(50)),
         ),
-    ),
-    section({ id: 'stats' },
-        dl(
-            dt('Hostname'),
-            dd(location.hostname || 'No host'),
-            dt('Port #'),
-            dd(location.port || 'No port number'),
-        )
     ),
     section({ id: 'draw' },
         DrawingCanvas(400, 200),

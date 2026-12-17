@@ -1,7 +1,7 @@
 import { time } from 'ellipsi'
 
-const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
-const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+const days = ['sunnuntai', 'maanantai', 'tiistai', 'keskiviikko', 'torstai', 'perjantai', 'lauantai']
+const months = ['tammikuuta', 'helmikuuta', 'maaliskuuta', 'huhtikuuta', 'toukokuuta', 'kesÃktauu', 'heinÃkuuta', 'elokuuta', 'syyskuuta', 'lokakuuta', 'marraskuuta', 'joulukuuta']
 
 const loop = (ms, fn) => {
     const trueloop = async () => {
@@ -34,10 +34,10 @@ export const DateTime = (refreshRate_ms) => {
     loop(refreshRate_ms, () => {
         const now = new Date()
         This.innerText
-            = days[now.getDay()] + ', '
+            = days[now.getDay()] + ' '
+            + now.getDate() + '. '
             + months[now.getMonth()] + ' '
-            + now.getDate() + ', '
-            + now.getFullYear()
+            + now.getFullYear() + '.'
     })
     return This
 }

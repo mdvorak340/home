@@ -23,7 +23,6 @@ body {
   grid-template:
     "head head" min-content
     "draw notes" 1fr
-    "draw stats" min-content
     "draw dates" min-content
     "foot foot" min-content
     / 1fr min-content;
@@ -31,7 +30,6 @@ body {
     grid-template:
       "head" min-content
       "notes" 1fr
-      "stats" min-content
       "dates" min-content
       "foot" min-content
       / 1fr;
@@ -48,10 +46,6 @@ footer {
 
 #dates {
   grid-area: dates;
-}
-
-#stats {
-  grid-area: stats;
 }
 
 #draw {
