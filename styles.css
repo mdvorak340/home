@@ -16,7 +16,7 @@ html {
 body {
   padding: 1rem;
   margin-inline: auto;
-  max-width: 1000px;
+  max-width: 1200px;
   height: 100vh;
   display: grid;
   gap: 1rem;
@@ -29,7 +29,8 @@ body {
   @media (width < 700px) {
     grid-template:
       "head" min-content
-      "notes" 1fr
+      "notes" 75vh
+      "draw" 100vw
       "dates" min-content
       "foot" min-content
       / 1fr;
@@ -50,9 +51,6 @@ footer {
 
 #draw {
   grid-area: draw;
-  @media (width < 700px) {
-    display: none;
-  }
 }
 
 #notes {
@@ -63,10 +61,6 @@ h1,
 h2,
 h3 {
   line-height: 1.2;
-}
-
-time {
-  white-space: nowrap;
 }
 
 footer {
@@ -121,6 +115,10 @@ textarea {
 
 textarea.notepad {
   resize: vertical;
+  font-family:monospace;
+  @media (width < 700px) {
+    width:400px;
+  }
 }
 
 button {
